@@ -14,7 +14,7 @@
 -->
 
 <?xml-stylesheet type="text/xsl" href="concerts.xsl"?>
-<concerts modified="October 22, 2026">
+<concerts modified="October 31, 2026">
 	<group year="1951">
 		<concert>
 			<date incomplete="yes"/>
@@ -1702,6 +1702,17 @@
 				<name instr="bass">August "Gus" Nemeth (?)</name>
 				<name instr="drums">Aldo Romano (?)</name>
 			</with>
+		</concert>
+		<concert>
+			<date>April 10</date>
+			<time>9 PM</time>
+			<place>Teatro Municipale, Reggio Emilia, Italy</place>
+			<with>
+				<name instr="bass">August "Gus" Nemeth</name>
+				<name instr="drums">Aldo Romano</name>
+			</with>
+			<image type="poster">1970-04-10-poster.jpg</image>
+			<comments>The Teatro Municipale is now the Teatro Municipale Romolo Valli. <a href="https://github.com/obruchez/keithjarrett-org/blob/master/images/1970-04-10-poster.jpg">Poster</a>.</comments>
 		</concert>
 		<concert>
 			<date>April 18</date>
