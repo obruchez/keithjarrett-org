@@ -14,7 +14,7 @@
 -->
 
 <?xml-stylesheet type="text/xsl" href="concerts.xsl"?>
-<concerts modified="October 31, 2026">
+<concerts modified="December 13, 2026">
 	<group year="1951">
 		<concert>
 			<date incomplete="yes"/>
@@ -1481,6 +1481,17 @@
 			</with>
 			<comments>Broadcast on October 15, 1969 by NRK Radio.</comments>
 			<privatecomments>Information from Johan Hauknes (June 30, 2016 email).</privatecomments>
+		</concert>
+		<concert>
+			<date>October 4</date>
+			<place>Teatro Comunale, Bologna, Italy</place>
+			<event>Festival Internazionale del Jazz di Bologna</event>
+			<with>
+				<name instr="bass">August "Gus" Nemeth</name>
+				<name instr="drums">Bob Ventrello</name>
+			</with>
+			<comments>Photograph by Roberto Masotti: <a href="https://29artsinprogress.com/keith-jarrett-jazz-festival-teatro-comunale-bologna/">Keith Jarrett, Jazz Festival, Teatro Comunale, Bologna</a> (1969).</comments>
+			<privatecomments>Exact date and lineup from Maurizio's discography (not confirmed by another source). Festival from the title of the photograph.</privatecomments>
 		</concert>
 		<concert>
 			<date>October 14</date>
@@ -4296,9 +4307,10 @@
 		</concert>
 		<concert>
 			<date>July 29</date>
-			<place>Piazza della Fontana Maggiore, Perugia, Italy</place>
+			<place>Piazza IV Novembre, Perugia, Italy</place>
 			<event>Umbria Jazz Festival</event>
 			<with solo="yes"/>
+			<comments>Recordings of this concert often give the place as "Piazza della Fontana Maggiore" or "Piazza Maggiore". The Fontana Maggiore is the fountain in the middle of Piazza IV Novembre.</comments>
 		</concert>
 		<concert>
 			<date>July 31</date>
