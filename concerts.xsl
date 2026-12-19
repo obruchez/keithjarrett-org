@@ -46,7 +46,6 @@
             <li>University of Portland, Portland, OR, USA, around 1972 (probably 1970-71?) (1-hour workshop with Miles Davis, a drummer, and a saxophonist)</li> <!-- Craig Kerr -->
             <li>Syracuse University, Syracuse, NY, USA, late October/early November of either 1971 or 1972 (unannounced solo concert, opening for Gato Barbieri)</li>
             <li>Boys Club, Pittsfield, MA, USA, in 1974 (different concert than the December 14, 1974 solo performance at the Berkshire Community College) (solo concert)</li> <!-- Ted Selke -->
-            <li>High School Auditorium, Santa Barbara, CA, USA, late 1974 or early to mid-1975 (solo concert)</li> <!-- John Marshall -->
             <li>Clark University, Worcester, MA, USA, 1974 or 1975 (solo concert)</li> <!-- Rob Doughty -->
             <li>Robert Mondavi Winery, Oakville, CA, USA, 1976 or 1977 (solo concert, double header with Dizzy Gillespie)</li> <!-- Jon Luttrell -->
             <li>Hartford, CT, USA, around 1979 (solo concert)</li> <!-- Jude Gartland -->

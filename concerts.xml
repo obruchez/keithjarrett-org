@@ -14,7 +14,7 @@
 -->
 
 <?xml-stylesheet type="text/xsl" href="concerts.xsl"?>
-<concerts modified="December 13, 2026">
+<concerts modified="December 19, 2026">
 	<group year="1951">
 		<concert>
 			<date incomplete="yes"/>
@@ -4857,7 +4857,7 @@
 			<place>Campbell Hall, UC Santa Barbara, Santa Barbara, CA, USA</place>
 			<with solo="yes"/>
 			<comments>Tonino V.: "John Carter quintet also featured during the same evening. John Carter gave a lecture at 2 PM on that same day."</comments>
-			<privatecomments>Added by Tonino Vantaggiato.</privatecomments>
+			<privatecomments>Added by Tonino Vantaggiato. Probably the solo concert remembered by John Marshall as "High School Auditorium, Santa Barbara, late 1974 or early to mid-1975" (DCP, July 7, 2026 email).</privatecomments>
 		</concert>
 		<concert>
 			<date>March 13</date>
