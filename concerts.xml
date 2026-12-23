@@ -1465,7 +1465,7 @@
 		</concert>
 		<concert>
 			<date>September 15-16 (?)</date>
-			<place>Tagsgaegget, Århus, Denmark</place>
+			<place>Tagsgaegget, Aarhus, Denmark</place>
 			<with>
 				<name>August "Gus" Nemeth</name>
 				<name>Bob Ventrello</name>
@@ -1677,7 +1677,7 @@
 		<concert>
 			<date>December 19</date>
 			<time>8:30 PM</time>
-			<place>Samson, Antwerpen, Belgium</place>
+			<place>Samson, Antwerp, Belgium</place>
 			<with>
 				<name>August "Gus" Nemeth</name>
 				<name>Paul Motian</name>
@@ -3438,7 +3438,7 @@
 		</concert>
 		<concert>
 			<date>March 27</date>
-			<place>Nürnberg, Germany</place>
+			<place>Nuremberg, Germany</place>
 			<with solo="yes"/>
 		</concert>
 		<concert>
@@ -4080,7 +4080,7 @@
 		</concert>
 		<concert>
 			<date>April 18</date>
-			<place>Funkhaus, Hannover, Germany</place>
+			<place>Funkhaus, Hanover, Germany</place>
 			<event>NDR Jazz Workshop</event>
 			<with>
 				<name>Jan Garbarek</name>
@@ -5737,7 +5737,7 @@
 		</concert>
 		<concert>
 			<date>May 14</date>
-			<place>Nürnberg, Germany</place>
+			<place>Nuremberg, Germany</place>
 			<event>Jazz Ost-West 76</event>
 			<with>
 				<name>Dewey Redman</name>
@@ -6074,7 +6074,7 @@
 		</concert>
 		<concert>
 			<date>October 12</date>
-			<place>Kongresshaus, Zürich, Switzerland</place>
+			<place>Kongresshaus, Zurich, Switzerland</place>
 			<with>
 				<name>Jan Garbarek</name>
 				<name>Palle Danielsson</name>
@@ -6121,7 +6121,7 @@
 		</concert>
 		<concert>
 			<date>October 17</date>
-			<place>Kuppelsaal, Stadthalle, Hannover, Germany</place>
+			<place>Kuppelsaal, Stadthalle, Hanover, Germany</place>
 			<with>
 				<name>Jan Garbarek</name>
 				<name>Palle Danielsson</name>
@@ -7004,7 +7004,7 @@
 		</concert>
 		<concert>
 			<date>June 24</date>
-			<place>Coliseu dos Recreios, Lisboa, Portugal</place>
+			<place>Coliseu dos Recreios, Lisbon, Portugal</place>
 			<with solo="yes"/>
 		</concert>
 		<concert>
@@ -7944,7 +7944,7 @@
 		</concert>
 		<concert>
 			<date>July 12</date>
-			<place>Den Haag, Netherlands</place>
+			<place>The Hague, Netherlands</place>
 			<event>North Sea Jazz Festival</event>
 			<with>
 				<name>Gary Peacock</name>
@@ -8039,7 +8039,7 @@
 		</concert>
 		<concert>
 			<date>October 30</date>
-			<place>Kongresshaus, Zürich, Switzerland</place>
+			<place>Kongresshaus, Zurich, Switzerland</place>
 			<with>
 				<name>Gary Peacock</name>
 				<name>Jack DeJohnette</name>
@@ -8895,7 +8895,7 @@
 		</concert>
 		<concert>
 			<date>May 19</date>
-			<place>Anhembi, Sao Paulo, Brazil</place>
+			<place>Anhembi, São Paulo, Brazil</place>
 			<with>
 				<name>Gary Peacock</name>
 				<name>Jack DeJohnette</name>
@@ -9144,7 +9144,7 @@
 		</concert>
 		<concert>
 			<date>November 19</date>
-			<place>Teatro Lirico, Milano, Italy</place>
+			<place>Teatro Lirico, Milan, Italy</place>
 			<with>
 				<name>Gary Peacock</name>
 				<name>Jack DeJohnette</name>
@@ -9211,7 +9211,7 @@
 		</concert>
 		<concert>
 			<date>December 5</date>
-			<place>Kongresshaus, Zürich, Switzerland</place>
+			<place>Kongresshaus, Zurich, Switzerland</place>
 			<with>
 				<name>Gary Peacock</name>
 				<name>Jack DeJohnette</name>
@@ -9634,7 +9634,7 @@
 		</concert>
 		<concert>
 			<date>November 24</date>
-			<place>Opernhaus, Zürich, Switzerland</place>
+			<place>Opernhaus, Zurich, Switzerland</place>
 			<with solo="yes"/>
 			<privatecomments>Bernhard Maag - PDF about the concert sent by email</privatecomments>
 		</concert>
@@ -9661,7 +9661,7 @@
 		</concert>
 		<concert>
 			<date>February 13</date>
-			<place>Teatro alla Scala, Milano, Italy</place>
+			<place>Teatro alla Scala, Milan, Italy</place>
 			<release id="la-scala">La Scala</release>
 			<with solo="yes"/>
 		</concert>
@@ -9929,7 +9929,7 @@
 		</concert>
 		<concert>
 			<date>October 21</date>
-			<place>Napoli, Italy</place>
+			<place>Naples, Italy</place>
 			<with solo="yes"/>
 			<privatecomments>Link to article given by Arnulf Müller (March 14, 2016 email).</privatecomments>
 		</concert>
@@ -9972,7 +9972,7 @@
 		</concert>
 		<concert>
 			<date incomplete="yes"></date>
-			<place>Tonhalle, Zürich, Switzerland</place>
+			<place>Tonhalle, Zurich, Switzerland</place>
 			<with solo="yes"/>
 			<comments>This concert was cancelled.</comments>
 		</concert>
@@ -10016,7 +10016,7 @@
 		</concert>
 		<concert>
 			<date>April 15</date>
-			<place>Teatro alla Scala, Milano, Italy</place>
+			<place>Teatro alla Scala, Milan, Italy</place>
 			<with solo="yes"/>
 			<comments>This concert was cancelled.</comments>
 		</concert>
@@ -10993,7 +10993,7 @@
 		</concert>
 		<concert>
 			<date>November 6</date>
-			<place>Sevilla, Spain</place>
+			<place>Seville, Spain</place>
 			<with>
 				<name>Gary Peacock</name>
 				<name>Jack DeJohnette</name>
@@ -11440,7 +11440,7 @@
 		</concert>
 		<concert>
 			<date>October 16</date>
-			<place>Tonhalle, Zürich, Switzerland</place>
+			<place>Tonhalle, Zurich, Switzerland</place>
 			<event></event>
 			<with solo="yes"/>
 		</concert>
